@@ -25,10 +25,11 @@ in a quiet stretch.
 
 ## Local grade (dev window, 1,440 bars)
 
-- Net PnL: (to be filled after grade-local)
-- Trades: (to be filled after grade-local)
-- Maximum drawdown: (to be filled after grade-local)
-- Deterministic (two runs reproduce byte-for-byte)
+- Net PnL: +8.238629 USDC (return +0.82%)
+- Trades: 185 (0 rejected)
+- Maximum drawdown: 3.64%
+- Fees: 8.164972 USDC; net PnL at 2x fees: -0.006874 USDC
+- Deterministic (two runs reproduce byte-for-byte; L1 regrade reproduced)
 
 ## Run
 
